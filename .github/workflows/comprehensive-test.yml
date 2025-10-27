@@ -240,7 +240,7 @@ jobs:
 
       - name: Upload diagnostics on failure
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: diagnostics-${{ matrix.build_config.name }}
           if-no-files-found: ignore
